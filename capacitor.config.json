@@ -1,8 +1,8 @@
 {
-  "appId": "me.svelte.apps",
+  "appId": "com.svelte.app",
   "appName": "svelte-apps",
-  "webDir": "dist",
+  "webDir": "www",
   "server": {
-    "androidScheme": "https" // ← CRITICAL: prevents file:// routing issues
+    "androidScheme": "https"
   }
 }
